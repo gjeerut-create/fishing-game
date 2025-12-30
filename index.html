@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Fishing Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b3d91;
+      color: white;
+      text-align: center;
+    }
+    button {
+      font-size: 18px;
+      padding: 15px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+    }
+    #log {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎣 เกมตกปลา</h1>
+  <p>กดปุ่มเพื่อหย่อนเบ็ด</p>
+
+  <button onclick="fish()">หย่อนเบ็ด</button>
+
+  <div id="log"></div>
+
+  <script>
+    function fish() {
+      const fishes = ["ปลาทู", "ปลากะพง", "ปลาทูน่า", "ปลาหายาก ✨"];
+      const result = fishes[Math.floor(Math.random() * fishes.length)];
+      document.getElementById("log").innerText = "คุณตกได้: " + result;
+    }
+  </script>
+
+</body>
+</html>
